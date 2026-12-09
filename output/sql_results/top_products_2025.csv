@@ -1,0 +1,21 @@
+product_name,category,format,units,revenue,gross_profit,rank_in_format
+Fries,Sides,Restaurant,3265095,16325475.0,13386889.0,1
+Iced Coffee,Drinks,Restaurant,3093404,15467020.0,12373616.0,2
+Classic Burger,Mains,Restaurant,1145954,14897402.0,9832285.0,3
+Chicken Sandwich,Mains,Restaurant,1061186,12734232.0,8659278.0,4
+Hot Coffee,Drinks,Restaurant,3407871,11927549.0,10121377.0,5
+Margherita Pizza,Mains,Restaurant,645850,9687750.0,7265813.0,6
+Caesar Salad,Mains,Restaurant,756772,8324492.0,5993634.0,7
+Chocolate Brownie,Desserts,Restaurant,1840909,8284091.0,6461591.0,8
+Kids Meal,Mains,Restaurant,889636,7117088.0,4626107.0,9
+Milkshake,Desserts,Restaurant,933584,6068296.0,4247807.0,10
+Snack Box,Grocery,Retail,3269994,29429946.0,13243476.0,1
+Cotton T-Shirt,Apparel,Retail,1451239,26122302.0,15673381.0,2
+Wireless Earbuds,Electronics,Retail,505650,24776850.0,11149583.0,3
+Phone Charger,Electronics,Retail,1222738,23232022.0,15100814.0,4
+Water Bottle,Home,Retail,958023,21076506.0,12645904.0,5
+Scented Candle,Home,Retail,1121176,17938816.0,12557171.0,6
+Sunscreen,Health,Retail,1367180,16406160.0,9843696.0,7
+Running Shoes,Apparel,Retail,165020,14686780.0,7343390.0,8
+Bluetooth Speaker,Electronics,Retail,175946,13899734.0,5559894.0,9
+Holiday Gift Set,Seasonal,Retail,330877,11580695.0,6369382.0,10

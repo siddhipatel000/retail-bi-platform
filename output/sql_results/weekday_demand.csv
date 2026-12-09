@@ -1,0 +1,15 @@
+format,weekday,avg_transactions
+Restaurant,1-Mon,370.0
+Restaurant,2-Tue,393.0
+Restaurant,3-Wed,439.0
+Restaurant,4-Thu,483.0
+Restaurant,5-Fri,669.0
+Restaurant,6-Sat,737.0
+Restaurant,7-Sun,548.0
+Retail,1-Mon,378.0
+Retail,2-Tue,356.0
+Retail,3-Wed,378.0
+Retail,4-Thu,411.0
+Retail,5-Fri,498.0
+Retail,6-Sat,644.0
+Retail,7-Sun,534.0
