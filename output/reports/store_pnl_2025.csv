@@ -1,0 +1,51 @@
+store_id,store_name,format,region,revenue,net_profit,net_margin_pct,cogs_pct,labor_cost_pct,occupancy_cost_pct,other_opex_pct,traffic_yoy_pct,main_issue,evidence,recommendation
+3,Denver Shop #03,Retail,West,6560328.2,-653616.2,-10.0,56.5,13.7,23.7,16.1,8.4,High rent / occupancy,occupancy cost +16.9 pts of sales vs typical retail,"Renegotiate lease at renewal, sublet unused space, or relocate to a smaller site."
+45,Baltimore Kitchen #45,Restaurant,Northeast,6693014.7,-525817.3,-7.9,30.4,43.2,2.7,31.5,5.6,Overstaffing,labor cost +17.4 pts of sales vs typical restaurant,Schedule staff to forecast demand (see staffing plan); cut idle hours on slow days.
+33,San Diego Kitchen #33,Restaurant,West,6264376.1,-494616.4,-7.9,39.3,34.3,3.1,31.2,4.8,High COGS / waste,cogs +9.4 pts of sales vs typical restaurant,Tighten inventory ordering and prep forecasts; audit waste and shrink weekly.
+28,San Diego Shop #28,Retail,West,5013996.1,-393837.1,-7.9,57.6,16.4,13.4,20.5,-7.9,High rent / occupancy,occupancy cost +6.6 pts of sales vs typical retail,"Renegotiate lease at renewal, sublet unused space, or relocate to a smaller site."
+8,Denver Shop #08,Retail,West,4428973.6,-341439.9,-7.7,57.1,13.0,7.5,30.1,-26.1,Falling sales,traffic -26% vs last year,Investigate local competition; run traffic-driving promotions; review store's future if decline continues.
+22,Austin Shop #22,Retail,South,5422667.3,-241346.5,-4.5,57.3,11.0,5.2,31.0,-27.9,Falling sales,traffic -28% vs last year,Investigate local competition; run traffic-driving promotions; review store's future if decline continues.
+12,Sacramento Shop #12,Retail,West,8205740.9,-227200.8,-2.8,56.5,21.6,6.7,18.0,2.7,Overstaffing,labor cost +9.0 pts of sales vs typical retail,Schedule staff to forecast demand (see staffing plan); cut idle hours on slow days.
+26,Boston Shop #26,Retail,Northeast,4641473.2,-183659.9,-4.0,57.3,13.1,13.6,19.9,-5.8,High rent / occupancy,occupancy cost +6.8 pts of sales vs typical retail,"Renegotiate lease at renewal, sublet unused space, or relocate to a smaller site."
+41,Columbus Kitchen #41,Restaurant,Midwest,3945993.8,-180396.1,-4.6,40.1,29.1,3.4,32.0,4.1,High COGS / waste,cogs +10.1 pts of sales vs typical restaurant,Tighten inventory ordering and prep forecasts; audit waste and shrink weekly.
+14,Pittsburgh Shop #14,Retail,Northeast,5147015.3,-174262.2,-3.4,58.4,14.0,11.0,20.0,-2.4,High rent / occupancy,occupancy cost +4.2 pts of sales vs typical retail,"Renegotiate lease at renewal, sublet unused space, or relocate to a smaller site."
+38,Portland Kitchen #38,Restaurant,West,3332103.5,-2526.5,-0.1,29.6,32.8,4.4,33.4,2.1,Overstaffing,labor cost +7.0 pts of sales vs typical restaurant,Schedule staff to forecast demand (see staffing plan); cut idle hours on slow days.
+7,Baltimore Shop #07,Retail,Northeast,5575389.0,61971.9,1.1,56.4,16.0,7.3,19.2,-0.1,,,
+21,Portland Shop #21,Retail,West,7268655.5,178143.0,2.5,57.2,13.6,7.4,19.3,2.9,,,
+2,Seattle Shop #02,Retail,West,6411115.6,194916.9,3.0,57.4,18.6,5.9,14.9,18.1,,,
+37,New York Kitchen #37,Restaurant,Northeast,5382584.7,205002.1,3.8,30.4,25.7,5.2,34.9,-4.2,,,
+18,Pittsburgh Shop #18,Retail,Northeast,5158031.4,208739.6,4.0,57.5,13.8,8.2,16.5,6.6,,,
+1,Miami Shop #01,Retail,South,4150680.8,216807.8,5.2,56.5,12.2,8.4,17.6,4.8,,,
+36,Seattle Kitchen #36,Restaurant,West,5877234.6,219027.0,3.7,29.9,30.0,3.6,32.8,3.7,,,
+5,Nashville Shop #05,Retail,South,4934027.5,231217.1,4.7,56.2,11.0,6.5,21.6,-8.1,,,
+30,Columbus Shop #30,Retail,Midwest,4405551.8,312138.3,7.1,56.4,11.0,6.4,19.1,-0.0,,,
+9,Phoenix Shop #09,Retail,West,8423395.6,314160.9,3.7,56.8,15.1,6.9,17.4,3.0,,,
+11,Seattle Shop #11,Retail,West,5684929.9,328466.0,5.8,55.8,12.8,8.3,17.3,3.7,,,
+10,Denver Shop #10,Retail,West,6270172.4,342026.4,5.5,57.0,9.9,9.3,18.4,1.5,,,
+16,Miami Shop #16,Retail,South,6635892.2,353593.3,5.3,57.7,10.8,5.7,20.5,-6.4,,,
+4,Baltimore Shop #04,Retail,Northeast,8711344.0,400046.1,4.6,57.8,13.0,7.7,17.0,5.9,,,
+46,Seattle Kitchen #46,Restaurant,West,3802093.7,409055.8,10.8,29.8,21.6,5.3,32.6,4.3,,,
+27,Pittsburgh Shop #27,Retail,Northeast,9287844.8,415124.6,4.5,57.3,13.4,7.2,17.6,4.6,,,
+43,Houston Kitchen #43,Restaurant,South,5924704.8,439738.4,7.4,30.9,26.2,1.4,34.1,-0.4,,,
+25,Minneapolis Shop #25,Retail,Midwest,4464670.3,453175.4,10.2,57.1,8.6,4.3,19.8,-3.2,,,
+31,Baltimore Kitchen #31,Restaurant,Northeast,5765076.0,453964.8,7.9,29.5,30.3,3.2,29.1,9.5,,,
+34,Chicago Kitchen #34,Restaurant,Midwest,3639886.4,462474.4,12.7,29.9,23.5,2.5,31.4,2.3,,,
+39,Houston Kitchen #39,Restaurant,South,3422670.6,475877.2,13.9,28.6,19.2,3.0,35.2,0.2,,,
+49,Austin Kitchen #49,Restaurant,South,3892756.2,497561.1,12.8,30.0,24.2,3.5,29.5,11.4,,,
+19,San Diego Shop #19,Retail,West,8541916.7,528463.5,6.2,57.6,10.8,6.5,18.9,-1.9,,,
+44,Seattle Kitchen #44,Restaurant,West,7184034.2,565606.6,7.9,30.4,27.0,2.3,32.4,1.5,,,
+23,Columbus Shop #23,Retail,Midwest,5330417.8,604111.0,11.3,58.0,10.4,4.2,16.1,7.2,,,
+20,Miami Shop #20,Retail,South,7291175.2,628783.5,8.6,56.8,12.7,3.4,18.5,3.2,,,
+47,Detroit Kitchen #47,Restaurant,Midwest,5366584.1,632730.8,11.8,29.9,24.5,2.1,31.7,2.8,,,
+32,Denver Kitchen #32,Restaurant,West,6916843.5,664281.4,9.6,29.6,25.9,3.2,31.7,1.2,,,
+13,Austin Shop #13,Retail,South,8514694.0,688235.8,8.1,56.7,12.7,3.8,18.8,1.7,,,
+42,Nashville Kitchen #42,Restaurant,South,5847020.1,745571.5,12.8,29.4,27.0,2.2,28.6,8.5,,,
+17,Atlanta Shop #17,Retail,South,8541799.4,849488.0,9.9,57.6,8.3,7.1,17.1,6.1,,,
+40,Denver Kitchen #40,Restaurant,West,6632171.8,849823.9,12.8,29.7,24.2,3.1,30.1,7.0,,,
+24,Miami Shop #24,Retail,South,7684172.1,854557.8,11.1,56.9,11.7,3.2,17.0,5.0,,,
+6,Miami Shop #06,Retail,South,8959526.4,905018.1,10.1,57.5,9.0,4.9,18.6,-1.0,,,
+50,Nashville Kitchen #50,Restaurant,South,6533998.5,931711.1,14.3,31.1,23.9,1.6,29.1,6.0,,,
+35,Chicago Kitchen #35,Restaurant,Midwest,6861859.0,968295.4,14.1,30.6,23.7,1.9,29.8,10.2,,,
+15,Miami Shop #15,Retail,South,9196816.8,1155021.6,12.6,58.2,9.0,4.7,15.6,11.4,,,
+48,Kansas City Kitchen #48,Restaurant,Midwest,7608733.8,1254021.9,16.5,29.9,23.0,1.7,28.9,7.2,,,
+29,Nashville Shop #29,Retail,South,8235594.0,1313460.4,15.9,56.6,8.2,2.5,16.7,12.3,,,

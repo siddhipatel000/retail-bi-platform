@@ -1,0 +1,21 @@
+product_name,category,format,units,revenue,gross_profit,yoy_growth_pct,margin_pct
+Fries,Sides,Restaurant,3265095,16325475.0,13386889.5,4.4,82.0
+Iced Coffee,Drinks,Restaurant,3093404,15467020.0,12373616.0,30.2,80.0
+Classic Burger,Mains,Restaurant,1145954,14897402.0,9832285.3,4.3,66.0
+Chicken Sandwich,Mains,Restaurant,1061186,12734232.0,8659277.8,4.6,68.0
+Hot Coffee,Drinks,Restaurant,3407871,11927548.5,10121376.9,4.5,84.9
+Margherita Pizza,Mains,Restaurant,645850,9687750.0,7265812.5,4.9,75.0
+Caesar Salad,Mains,Restaurant,756772,8324492.0,5993634.2,4.6,72.0
+Chocolate Brownie,Desserts,Restaurant,1840909,8284090.5,6461590.6,4.6,78.0
+Kids Meal,Mains,Restaurant,889636,7117088.0,4626107.2,5.2,65.0
+Milkshake,Desserts,Restaurant,933584,6068296.0,4247807.2,4.1,70.0
+Snack Box,Grocery,Retail,3269994,29429946.0,13243475.7,6.6,45.0
+Cotton T-Shirt,Apparel,Retail,1451239,26122302.0,15673381.2,5.6,60.0
+Wireless Earbuds,Electronics,Retail,505650,24776850.0,11149582.5,6.2,45.0
+Phone Charger,Electronics,Retail,1222738,23232022.0,15100814.3,-9.7,65.0
+Water Bottle,Home,Retail,958023,21076506.0,12645903.6,6.0,60.0
+Scented Candle,Home,Retail,1121176,17938816.0,12557171.2,6.4,70.0
+Sunscreen,Health,Retail,1367180,16406160.0,9843696.0,5.1,60.0
+Running Shoes,Apparel,Retail,165020,14686780.0,7343390.0,6.2,50.0
+Bluetooth Speaker,Electronics,Retail,175946,13899734.0,5559893.6,6.0,40.0
+Holiday Gift Set,Seasonal,Retail,330877,11580695.0,6369382.2,3.8,55.0

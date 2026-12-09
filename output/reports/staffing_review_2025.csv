@@ -1,0 +1,51 @@
+store_id,store_name,format,avg_coverage,pct_days_understaffed,pct_days_overstaffed,excess_labor_cost,avg_wait_minutes
+45,Baltimore Kitchen #45,Restaurant,1.61,0.0,99.45,809311.38,7.29
+12,Sacramento Shop #12,Retail,1.64,0.27,99.73,515542.3,1.65
+33,San Diego Kitchen #33,Restaurant,1.13,1.65,40.66,60338.61,11.16
+50,Nashville Kitchen #50,Restaurant,1.15,1.65,46.98,56008.93,11.14
+43,Houston Kitchen #43,Restaurant,1.1,4.12,31.32,33493.95,11.45
+2,Seattle Shop #02,Retail,1.11,3.3,36.26,32198.1,2.86
+13,Austin Shop #13,Retail,1.13,1.92,39.01,31261.3,2.54
+27,Pittsburgh Shop #27,Retail,1.12,2.2,35.71,31037.1,2.7
+9,Phoenix Shop #09,Retail,1.11,3.85,35.44,29690.65,2.59
+31,Baltimore Kitchen #31,Restaurant,1.06,4.4,20.6,26319.98,9.46
+28,San Diego Shop #28,Retail,1.11,3.85,34.07,22469.6,2.97
+48,Kansas City Kitchen #48,Restaurant,1.05,9.89,20.05,18876.15,10.36
+22,Austin Shop #22,Retail,1.11,3.85,32.42,18302.33,2.81
+8,Denver Shop #08,Retail,1.12,2.2,37.09,15806.53,2.66
+15,Miami Shop #15,Retail,1.08,5.49,23.9,14742.85,3.33
+24,Miami Shop #24,Retail,1.09,2.75,26.37,14625.04,2.69
+20,Miami Shop #20,Retail,1.06,8.79,19.23,12988.89,2.77
+32,Denver Kitchen #32,Restaurant,1.03,12.09,12.36,11478.76,9.96
+16,Miami Shop #16,Retail,1.06,8.52,19.23,10350.35,3.21
+37,New York Kitchen #37,Restaurant,1.0,19.23,10.44,10116.38,12.08
+44,Seattle Kitchen #44,Restaurant,1.01,15.11,10.16,9850.48,11.75
+35,Chicago Kitchen #35,Restaurant,1.02,10.71,9.62,8632.67,12.08
+42,Nashville Kitchen #42,Restaurant,0.99,21.15,7.97,7176.87,10.46
+11,Seattle Shop #11,Retail,1.03,13.46,13.19,6998.41,2.42
+39,Houston Kitchen #39,Restaurant,1.04,12.91,17.86,6638.62,8.5
+14,Pittsburgh Shop #14,Retail,1.02,13.46,12.91,6579.14,3.76
+21,Portland Shop #21,Retail,1.01,16.21,7.42,6264.04,3.22
+1,Miami Shop #01,Retail,1.05,10.71,14.29,6142.49,2.71
+41,Columbus Kitchen #41,Restaurant,1.01,14.29,8.79,6084.34,15.08
+19,San Diego Shop #19,Retail,1.02,11.81,10.99,5495.8,3.31
+3,Denver Shop #03,Retail,0.99,23.35,7.97,5115.13,2.91
+30,Columbus Shop #30,Retail,1.03,12.64,15.11,5053.54,2.64
+47,Detroit Kitchen #47,Restaurant,0.97,23.35,6.32,4672.58,11.13
+36,Seattle Kitchen #36,Restaurant,0.95,34.07,4.12,4588.09,11.64
+38,Portland Kitchen #38,Restaurant,0.99,20.05,7.42,4469.65,10.44
+26,Boston Shop #26,Retail,1.0,18.41,9.07,3858.71,3.26
+6,Miami Shop #06,Retail,1.01,15.38,8.24,3590.31,3.34
+18,Pittsburgh Shop #18,Retail,0.98,26.1,6.59,3535.47,3.43
+40,Denver Kitchen #40,Restaurant,0.93,39.29,2.47,2978.22,11.58
+4,Baltimore Shop #04,Retail,0.94,36.81,2.2,2538.19,3.73
+7,Baltimore Shop #07,Retail,0.97,26.92,3.85,2400.81,2.86
+23,Columbus Shop #23,Retail,0.95,35.44,3.85,1915.56,3.86
+34,Chicago Kitchen #34,Restaurant,0.93,39.01,1.65,1858.95,12.0
+25,Minneapolis Shop #25,Retail,0.95,38.19,5.49,1645.64,3.34
+49,Austin Kitchen #49,Restaurant,0.91,47.53,1.37,1411.51,12.74
+5,Nashville Shop #05,Retail,0.94,35.99,3.85,1379.05,2.85
+46,Seattle Kitchen #46,Restaurant,0.89,54.67,1.92,1340.62,12.4
+29,Nashville Shop #29,Retail,0.92,45.05,1.65,1281.16,3.22
+17,Atlanta Shop #17,Retail,0.89,60.71,1.1,1274.96,3.84
+10,Denver Shop #10,Retail,0.81,86.81,0.82,654.57,3.92

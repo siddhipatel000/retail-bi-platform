@@ -1,0 +1,51 @@
+store_id,store_name,format,region,csat,wait_min,waste_pct,sales_per_labor_hour,sales_per_sqft,net_margin_pct,ops_score,issues,needs_improvement
+41,Columbus Kitchen #41,Restaurant,Midwest,3.83,15.08,10.72,59.27,957.53,-4.6,28.0,"low satisfaction, long waits, high waste/shrink, low labor productivity, weak margin",True
+33,San Diego Kitchen #33,Restaurant,West,4.15,11.16,10.18,59.32,1430.22,-7.9,36.0,"high waste/shrink, low labor productivity, weak margin",True
+14,Pittsburgh Shop #14,Retail,Northeast,3.97,3.76,2.45,155.91,370.61,-3.4,36.0,"low satisfaction, long waits, high waste/shrink, weak margin",True
+28,San Diego Shop #28,Retail,West,4.24,2.97,1.92,122.5,289.96,-7.9,41.0,"low labor productivity, weak margin",True
+4,Baltimore Shop #04,Retail,Northeast,4.12,3.73,2.01,174.86,550.65,4.6,44.0,"low satisfaction, long waits, high waste/shrink",True
+23,Columbus Shop #23,Retail,Midwest,4.06,3.86,2.17,170.55,631.04,11.3,44.0,"low satisfaction, long waits, high waste/shrink",True
+26,Boston Shop #26,Retail,Northeast,4.23,3.26,1.76,166.96,294.4,-4.0,45.0,weak margin,False
+18,Pittsburgh Shop #18,Retail,Northeast,4.2,3.43,1.84,157.92,479.91,4.0,46.0,,False
+16,Miami Shop #16,Retail,South,4.19,3.21,1.97,149.88,496.25,5.3,46.0,,False
+43,Houston Kitchen #43,Restaurant,South,4.15,11.45,4.61,65.47,2306.23,7.4,46.0,,False
+2,Seattle Shop #02,Retail,West,4.28,2.86,1.78,118.1,622.32,3.0,46.0,low labor productivity,False
+45,Baltimore Kitchen #45,Restaurant,Northeast,4.38,7.29,4.3,52.33,1892.82,-7.9,47.0,"low labor productivity, weak margin",True
+15,Miami Shop #15,Retail,South,4.08,3.33,2.26,175.3,553.52,12.6,47.0,"low satisfaction, high waste/shrink",True
+21,Portland Shop #21,Retail,West,4.27,3.22,1.67,162.37,484.67,2.5,48.0,,False
+22,Austin Shop #22,Retail,South,4.32,2.81,1.68,157.13,471.7,-4.5,48.0,weak margin,False
+37,New York Kitchen #37,Restaurant,Northeast,4.22,12.08,4.3,83.77,1079.11,3.8,49.0,,False
+8,Denver Shop #08,Retail,West,4.36,2.66,1.6,169.31,500.73,-7.7,49.0,weak margin,False
+36,Seattle Kitchen #36,Restaurant,West,4.36,11.64,3.9,69.35,1438.74,3.7,49.0,,False
+3,Denver Shop #03,Retail,West,4.44,2.91,1.2,147.75,475.73,-10.0,49.0,weak margin,False
+19,San Diego Shop #19,Retail,West,4.2,3.31,1.9,186.66,639.8,6.2,49.0,,False
+49,Austin Kitchen #49,Restaurant,South,4.29,12.74,4.02,71.02,1066.22,12.8,49.0,,False
+17,Atlanta Shop #17,Retail,South,4.14,3.84,1.87,209.11,866.4,9.9,49.0,"low satisfaction, long waits",True
+35,Chicago Kitchen #35,Restaurant,Midwest,4.18,12.08,4.43,75.07,1745.13,14.1,50.0,,False
+38,Portland Kitchen #38,Restaurant,West,4.46,10.44,3.71,66.71,1111.07,-0.1,50.0,weak margin,False
+50,Nashville Kitchen #50,Restaurant,South,4.12,11.14,4.73,72.5,2036.15,14.3,50.0,low satisfaction,False
+44,Seattle Kitchen #44,Restaurant,West,4.26,11.75,4.24,76.74,2176.98,7.9,50.0,,False
+6,Miami Shop #06,Retail,South,4.2,3.34,1.86,187.83,527.0,10.1,50.0,,False
+27,Pittsburgh Shop #27,Retail,Northeast,4.34,2.7,1.63,155.61,707.65,4.5,51.0,,False
+10,Denver Shop #10,Retail,West,4.23,3.92,1.48,223.03,424.35,5.5,51.0,long waits,False
+34,Chicago Kitchen #34,Restaurant,Midwest,4.35,12.0,3.92,70.62,1214.51,12.7,51.0,,False
+9,Phoenix Shop #09,Retail,West,4.43,2.59,1.38,134.53,622.48,3.7,52.0,,False
+47,Detroit Kitchen #47,Restaurant,Midwest,4.39,11.13,3.89,68.4,1694.53,11.8,52.0,,False
+20,Miami Shop #20,Retail,South,4.41,2.77,1.37,126.83,819.88,8.6,52.0,low labor productivity,False
+42,Nashville Kitchen #42,Restaurant,South,4.46,10.46,3.62,63.23,1621.47,12.8,53.0,,False
+25,Minneapolis Shop #25,Retail,Midwest,4.28,3.34,1.56,194.52,529.99,10.2,53.0,,False
+7,Baltimore Shop #07,Retail,Northeast,4.5,2.86,1.05,138.96,593.0,1.1,53.0,,False
+24,Miami Shop #24,Retail,South,4.41,2.69,1.45,143.99,785.06,11.1,54.0,,False
+13,Austin Shop #13,Retail,South,4.44,2.54,1.35,132.67,627.46,8.1,54.0,,False
+12,Sacramento Shop #12,Retail,West,4.61,1.65,1.16,95.68,656.41,-2.8,54.0,"low labor productivity, weak margin",True
+1,Miami Shop #01,Retail,South,4.47,2.71,1.2,141.17,351.16,5.2,54.0,,False
+40,Denver Kitchen #40,Restaurant,West,4.39,11.58,3.79,83.56,1478.75,12.8,55.0,,False
+46,Seattle Kitchen #46,Restaurant,West,4.36,12.4,3.82,93.41,886.68,10.8,55.0,,False
+31,Baltimore Kitchen #31,Restaurant,Northeast,4.51,9.46,3.65,75.06,1588.61,7.9,56.0,,False
+5,Nashville Shop #05,Retail,South,4.54,2.85,0.97,151.23,448.1,4.7,56.0,,False
+48,Kansas City Kitchen #48,Restaurant,Midwest,4.38,10.36,3.96,76.88,1879.63,16.5,56.0,,False
+32,Denver Kitchen #32,Restaurant,West,4.48,9.96,3.68,78.95,1444.02,9.6,56.0,,False
+30,Columbus Shop #30,Retail,Midwest,4.54,2.64,1.05,157.74,366.82,7.1,58.0,,False
+29,Nashville Shop #29,Retail,South,4.39,3.22,1.29,194.14,937.14,15.9,58.0,,False
+11,Seattle Shop #11,Retail,West,4.66,2.42,0.71,165.13,546.73,5.8,62.0,,False
+39,Houston Kitchen #39,Restaurant,South,4.71,8.5,3.09,82.17,1100.18,13.9,63.0,,False
