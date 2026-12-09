@@ -1,0 +1,51 @@
+store_id,store_name,city,region,format,size_sqft,open_date,monthly_rent,monthly_utilities,monthly_other_opex,hourly_wage
+1,Miami Shop #01,Miami,South,Retail,11820,2023-03-03,25960.0,3154.0,60974.0,17.29
+2,Seattle Shop #02,Seattle,West,Retail,10302,2018-03-14,29364.0,2397.0,79834.0,22.0
+3,Denver Shop #03,Denver,West,Retail,13790,2016-09-14,125604.0,3715.0,88080.0,20.18
+4,Baltimore Shop #04,Baltimore,Northeast,Retail,15820,2021-03-30,51681.0,3969.0,123435.0,22.67
+5,Nashville Shop #05,Nashville,South,Retail,11011,2018-10-03,24074.0,2749.0,88959.0,16.6
+6,Miami Shop #06,Miami,South,Retail,17001,2016-11-07,32194.0,4105.0,138619.0,16.85
+7,Baltimore Shop #07,Baltimore,Northeast,Retail,9402,2018-04-14,31789.0,2264.0,89205.0,22.24
+8,Denver Shop #08,Denver,West,Retail,8845,2015-07-01,25214.0,2355.0,111036.0,22.03
+9,Phoenix Shop #09,Phoenix,West,Retail,13532,2019-12-19,44922.0,3709.0,122419.0,20.35
+10,Denver Shop #10,Denver,West,Retail,14776,2015-07-05,44897.0,3642.0,96073.0,22.03
+11,Seattle Shop #11,Seattle,West,Retail,10398,2015-11-07,36633.0,2760.0,81738.0,21.16
+12,Sacramento Shop #12,Sacramento,West,Retail,12501,2017-06-07,42337.0,3164.0,123239.0,20.7
+13,Austin Shop #13,Austin,South,Retail,13570,2017-02-17,23596.0,3219.0,133131.0,16.79
+14,Pittsburgh Shop #14,Pittsburgh,Northeast,Retail,13888,2020-01-19,44111.0,3194.0,85834.0,21.76
+15,Miami Shop #15,Miami,South,Retail,16615,2015-07-15,32113.0,4030.0,119503.0,15.71
+16,Miami Shop #16,Miami,South,Retail,13372,2021-08-25,28234.0,3076.0,113393.0,16.18
+17,Atlanta Shop #17,Atlanta,South,Retail,9859,2020-05-21,47885.0,2381.0,122037.0,17.27
+18,Pittsburgh Shop #18,Pittsburgh,Northeast,Retail,10748,2021-04-19,32348.0,2795.0,71080.0,21.74
+19,San Diego Shop #19,San Diego,West,Retail,13351,2019-10-16,42768.0,3511.0,134482.0,20.22
+20,Miami Shop #20,Miami,South,Retail,8893,2015-12-12,18358.0,2150.0,112434.0,16.11
+21,Portland Shop #21,Portland,West,Retail,14997,2017-08-15,40817.0,3991.0,117180.0,22.04
+22,Austin Shop #22,Austin,South,Retail,11496,2021-06-06,20681.0,2626.0,139887.0,17.29
+23,Columbus Shop #23,Columbus,Midwest,Retail,8447,2016-03-06,16537.0,2101.0,71484.0,17.71
+24,Miami Shop #24,Miami,South,Retail,9788,2023-03-13,18203.0,2518.0,108795.0,16.91
+25,Minneapolis Shop #25,Minneapolis,Midwest,Retail,8424,2022-11-14,14136.0,2048.0,73684.0,16.65
+26,Boston Shop #26,Boston,Northeast,Retail,15766,2018-11-16,48620.0,4095.0,76967.0,21.85
+27,Pittsburgh Shop #27,Pittsburgh,Northeast,Retail,13125,2020-05-09,52183.0,3390.0,136391.0,20.93
+28,San Diego Shop #28,San Diego,West,Retail,17292,2019-03-14,51613.0,4391.0,85450.0,20.04
+29,Nashville Shop #29,Nashville,South,Retail,8788,2021-10-31,15165.0,1980.0,114848.0,15.92
+30,Columbus Shop #30,Columbus,Midwest,Retail,12010,2017-03-11,20425.0,3033.0,70217.0,17.42
+31,Baltimore Kitchen #31,Baltimore,Northeast,Restaurant,3629,2017-12-22,12392.0,3202.0,139798.0,22.71
+32,Denver Kitchen #32,Denver,West,Restaurant,4790,2015-09-22,14165.0,4012.0,182932.0,20.47
+33,San Diego Kitchen #33,San Diego,West,Restaurant,4380,2020-09-07,11811.0,4291.0,163059.0,20.34
+34,Chicago Kitchen #34,Chicago,Midwest,Restaurant,2997,2023-02-21,4961.0,2746.0,95203.0,16.58
+35,Chicago Kitchen #35,Chicago,Midwest,Restaurant,3932,2022-05-27,7156.0,3469.0,170129.0,17.77
+36,Seattle Kitchen #36,Seattle,West,Restaurant,4085,2022-12-08,14178.0,3489.0,160865.0,20.77
+37,New York Kitchen #37,New York,Northeast,Restaurant,4988,2015-10-08,18326.0,4920.0,156320.0,21.56
+38,Portland Kitchen #38,Portland,West,Restaurant,2999,2018-12-30,9246.0,2849.0,92608.0,21.88
+39,Houston Kitchen #39,Houston,South,Restaurant,3111,2022-10-12,5658.0,2866.0,100451.0,15.81
+40,Denver Kitchen #40,Denver,West,Restaurant,4485,2022-01-13,13265.0,4046.0,166489.0,20.26
+41,Columbus Kitchen #41,Columbus,Midwest,Restaurant,4121,2022-05-21,7827.0,3503.0,105108.0,17.24
+42,Nashville Kitchen #42,Nashville,South,Restaurant,3606,2017-05-08,7145.0,3378.0,139333.0,17.1
+43,Houston Kitchen #43,Houston,South,Restaurant,2569,2018-05-14,4932.0,2100.0,168176.0,17.13
+44,Seattle Kitchen #44,Seattle,West,Restaurant,3300,2022-02-22,10322.0,3199.0,194053.0,20.73
+45,Baltimore Kitchen #45,Baltimore,Northeast,Restaurant,3536,2017-11-01,11993.0,3234.0,175622.0,22.61
+46,Seattle Kitchen #46,Seattle,West,Restaurant,4288,2022-10-20,13025.0,3765.0,103142.0,20.19
+47,Detroit Kitchen #47,Detroit,Midwest,Restaurant,3167,2016-07-13,6529.0,2895.0,141783.0,16.75
+48,Kansas City Kitchen #48,Kansas City,Midwest,Restaurant,4048,2019-06-06,6582.0,3947.0,183449.0,17.67
+49,Austin Kitchen #49,Austin,South,Restaurant,3651,2019-10-09,7854.0,3609.0,95686.0,17.18
+50,Nashville Kitchen #50,Nashville,South,Restaurant,3209,2021-02-14,5783.0,3045.0,158684.0,17.31

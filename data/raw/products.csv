@@ -1,0 +1,21 @@
+product_id,product_name,category,format,unit_price,unit_cost
+1,Wireless Earbuds,Electronics,Retail,49.0,26.95
+2,Phone Charger,Electronics,Retail,19.0,6.65
+3,Bluetooth Speaker,Electronics,Retail,79.0,47.4
+4,Running Shoes,Apparel,Retail,89.0,44.5
+5,Cotton T-Shirt,Apparel,Retail,18.0,7.2
+6,Water Bottle,Home,Retail,22.0,8.8
+7,Scented Candle,Home,Retail,16.0,4.8
+8,Holiday Gift Set,Seasonal,Retail,35.0,15.75
+9,Snack Box,Grocery,Retail,9.0,4.95
+10,Sunscreen,Health,Retail,12.0,4.8
+11,Classic Burger,Mains,Restaurant,13.0,4.42
+12,Chicken Sandwich,Mains,Restaurant,12.0,3.84
+13,Caesar Salad,Mains,Restaurant,11.0,3.08
+14,Margherita Pizza,Mains,Restaurant,15.0,3.75
+15,Fries,Sides,Restaurant,5.0,0.9
+16,Iced Coffee,Drinks,Restaurant,5.0,1.0
+17,Hot Coffee,Drinks,Restaurant,3.5,0.53
+18,Milkshake,Desserts,Restaurant,6.5,1.95
+19,Kids Meal,Mains,Restaurant,8.0,2.8
+20,Chocolate Brownie,Desserts,Restaurant,4.5,0.99
