@@ -1,5 +1,6 @@
 """Build a single self-contained interactive HTML dashboard (Plotly) from the reports."""
 import html
+import json
 import sqlite3
 
 import pandas as pd
@@ -42,6 +43,72 @@ def fig_html(fig, first=False):
     fig.update_layout(**LAYOUT)
     return fig.to_html(full_html=False, include_plotlyjs=True if first else False,
                        config={"displaylogo": False, "responsive": True})
+
+
+SIMULATOR = """
+<div class="sim">
+  <div class="controls">
+    <label>Store <select id="simStore"></select></label>
+    <label>Customer traffic <span id="v_traffic"></span><input type="range" id="traffic" min="-30" max="30" value="0" step="1"></label>
+    <label>Prices <span id="v_price"></span><input type="range" id="price" min="-10" max="10" value="0" step="1"></label>
+    <label>Rent <span id="v_rent"></span><input type="range" id="rent" min="-50" max="20" value="0" step="5"></label>
+    <label>Staff hours <span id="v_hours"></span><input type="range" id="hours" min="-40" max="20" value="0" step="5"></label>
+    <label>Product cost / waste <span id="v_cogs"></span><input type="range" id="cogs" min="-5" max="5" value="0" step="0.5"></label>
+    <button id="simReset" type="button">Reset</button>
+  </div>
+  <div><table id="simTable"></table><p id="simVerdict" class="verdict"></p>
+  <p class="hint">Assumptions: half of staff cost moves with traffic; product cost moves with units sold; price changes don't change traffic.</p></div>
+</div>
+<style>
+.sim{display:grid;grid-template-columns:320px 1fr;gap:24px;background:#f9fafb;border-radius:10px;padding:16px}
+@media(max-width:900px){.sim{grid-template-columns:1fr}}
+.sim label{display:block;font-size:13px;font-weight:600;margin-bottom:12px} .sim label span{float:right;color:#2563eb}
+.sim input[type=range]{width:100%} .sim select{width:100%;padding:6px;margin-top:4px}
+.sim button{padding:6px 14px;border:1px solid #d1d5db;border-radius:6px;background:#fff;cursor:pointer}
+#simTable td.num{text-align:right;font-variant-numeric:tabular-nums} .verdict{font-size:16px;font-weight:700;margin:10px 0 4px}
+.hint{color:#6b7280;font-size:12px}
+</style>
+<script>
+(function(){
+  const data = __DATA__;
+  const $ = id => document.getElementById(id);
+  const sel = $("simStore");
+  data.slice().sort((a,b)=>(a.revenue-a.cogs-a.labor-a.occupancy-a.other)-(b.revenue-b.cogs-b.labor-b.occupancy-b.other))
+      .forEach(d => { const o=document.createElement("option"); o.value=d.store_id;
+        const p=d.revenue-d.cogs-d.labor-d.occupancy-d.other; o.textContent=d.store_name+(p<0?"  (losing money)":""); sel.appendChild(o); });
+  const money = v => (v<0?"-":"")+"$"+Math.abs(Math.round(v)).toLocaleString();
+  const pct = v => (v>0?"+":"")+v+"%";
+  function pnl(d, t, pr, rent, hrs, cg){
+    const rev = d.revenue*(1+t)*(1+pr);
+    const cogs = d.cogs*(1+t) + cg*rev;
+    const labor = d.labor*(0.5+0.5*(1+t))*(1+hrs);
+    const occ = d.occupancy + (d.occupancy*0.85)*rent;   // ~85% of occupancy cost is rent
+    const lines = {Revenue:rev, "Product cost":-cogs, "Staff cost":-labor, "Rent & utilities":-occ, "Other overhead":-d.other};
+    lines["Net profit"] = rev-cogs-labor-occ-d.other; return lines;
+  }
+  function update(){
+    const d = data.find(x => x.store_id == sel.value);
+    const t=+$("traffic").value/100, pr=+$("price").value/100, rent=+$("rent").value/100, hrs=+$("hours").value/100, cg=+$("cogs").value/100;
+    $("v_traffic").textContent=pct(+$("traffic").value); $("v_price").textContent=pct(+$("price").value);
+    $("v_rent").textContent=pct(+$("rent").value); $("v_hours").textContent=pct(+$("hours").value);
+    $("v_cogs").textContent=(cg>0?"+":"")+$("cogs").value+" pts";
+    const base=pnl(d,0,0,0,0,0), now=pnl(d,t,pr,rent,hrs,cg);
+    let h="<tr><th></th><th>2025 actual</th><th>Your scenario</th><th>Change</th></tr>";
+    for (const k in base){ const b=k==="Net profit"?"<b>":"", e=k==="Net profit"?"</b>":"";
+      h+=`<tr><td>${b}${k}${e}</td><td class="num">${b}${money(base[k])}${e}</td><td class="num">${b}${money(now[k])}${e}</td><td class="num">${money(now[k]-base[k])}</td></tr>`; }
+    const m=100*now["Net profit"]/now.Revenue;
+    h+=`<tr><td>Net margin</td><td class="num">${(100*base["Net profit"]/base.Revenue).toFixed(1)}%</td><td class="num">${m.toFixed(1)}%</td><td></td></tr>`;
+    $("simTable").innerHTML=h;
+    const v=$("simVerdict"); v.textContent = now["Net profit"]>=0 ? "Profitable in this scenario" : "Still losing money in this scenario";
+    v.style.color = now["Net profit"]>=0 ? "#16a34a" : "#dc2626";
+  }
+  ["traffic","price","rent","hours","cogs"].forEach(id => $(id).addEventListener("input", update));
+  sel.addEventListener("change", update);
+  $("simReset").addEventListener("click", () => { ["traffic","price","rent","hours","cogs"].forEach(id => $(id).value=0); update(); });
+  update();
+})();
+</script>
+"""
 
 
 def build():
@@ -151,6 +218,21 @@ def build():
     needs = ops[ops.needs_improvement][["store_name", "format", "ops_score", "csat", "wait_min", "waste_pct", "issues"]]
     needs_tbl = table(needs)
 
+    # ---- 6. turnaround plan + what-if simulator
+    tp = r("turnaround_plan.csv").sort_values("profit")
+    f7 = go.Figure([
+        go.Bar(y=tp.store_name, x=tp.profit, orientation="h", name=f"{ANALYSIS_YEAR} profit", marker_color=RED),
+        go.Bar(y=tp.store_name, x=tp.profit_after_plan, orientation="h", name="After turnaround plan",
+               marker_color=BLUE)])
+    f7.update_layout(title="Loss-making stores: profit before and after the plan", barmode="group",
+                     xaxis_title="Net profit ($)", height=480, yaxis=dict(autorange="reversed"))
+    tp_tbl = table(tp[["store_name", "profit", "lease_saving", "staffing_saving", "waste_saving",
+                       "profit_after_plan", "sales_increase_to_break_even_pct", "decision"]],
+                   money_cols=("profit", "lease_saving", "staffing_saving", "waste_saving", "profit_after_plan"),
+                   pct_cols=("sales_increase_to_break_even_pct",))
+    fixed = int((tp.profit_after_plan >= 0).sum())
+    sim_html = SIMULATOR.replace("__DATA__", json.dumps(r("simulator_base_pnl.csv").to_dict("records")))
+
     page = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Retail & Restaurant BI Dashboard</title>
@@ -176,7 +258,7 @@ footer{{text-align:center;color:#9ca3af;font-size:12px;padding:20px}}
 <header><h1>Retail & Restaurant Business Intelligence</h1>
 <p>50 locations · 30 retail shops, 20 restaurants · history {daily.date.min():%b %Y} – {daily.date.max():%b %Y} · forecast Q1 2026</p></header>
 <nav><a href="#profit">Profitability</a><a href="#products">Products</a><a href="#demand">Demand forecast</a>
-<a href="#staffing">Staffing</a><a href="#ops">Operations</a></nav>
+<a href="#staffing">Staffing</a><a href="#ops">Operations</a><a href="#whatif">Turnaround & what-if</a></nav>
 <main>
 <div class="kpis">{kpi_html}</div>
 
@@ -206,6 +288,13 @@ over-staffed days are wasted wages.</p>
 <section id="ops"><h2>5. Which locations need operational improvements?</h2>
 <p class="q">Score = average of satisfaction, wait time, waste, labor productivity and margin, compared within format (50 = typical store).</p>
 {fig_html(f6)}<h3>Stores flagged for improvement</h3>{needs_tbl}</section>
+
+<section id="whatif"><h2>6. How do we turn the losing stores around?</h2>
+<p class="q">Three realistic fixes, each based on what peer stores already achieve: renegotiate the lease to peer level at renewal,
+stop over-scheduling staff, and cut waste halfway to the typical store. {fixed} of {len(tp)} losing stores get back to profit;
+the rest need a sales push or should be considered for closing.</p>
+{fig_html(f7)}<h3>Turnaround plan per store</h3>{tp_tbl}
+<h3>What-if simulator: try your own plan for any store</h3>{sim_html}</section>
 </main><footer>Synthetic data generated for demonstration · built with Python, SQL (SQLite), scikit-learn and Plotly</footer>
 </body></html>"""
     (OUT / "dashboard.html").write_text(page, encoding="utf-8")
