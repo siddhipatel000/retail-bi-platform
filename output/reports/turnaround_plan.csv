@@ -1,0 +1,12 @@
+store_id,store_name,format,profit,lease_saving,staffing_saving,waste_saving,profit_after_plan,sales_increase_to_break_even_pct,traffic_yoy_pct,decision
+3,Denver Shop #03,Retail,-653616.2,602899.2,5115.1,0.0,-45601.9,1.9,8.4,Fix + grow: also needs a sales push
+45,Baltimore Kitchen #45,Restaurant,-525817.3,0.0,809311.4,16788.7,300282.9,0.0,5.6,Fix: turnaround plan restores profit
+33,San Diego Kitchen #33,Restaurant,-494616.4,0.0,60338.6,293110.9,-141166.8,4.6,4.8,Fix + grow: also needs a sales push
+28,San Diego Shop #28,Retail,-393837.1,231267.2,22469.6,11365.2,-128735.0,7.4,-7.9,Fix + grow: also needs a sales push
+8,Denver Shop #08,Retail,-341439.9,0.0,15806.5,0.0,-325633.4,20.1,-26.1,Consider closing or relocating
+22,Austin Shop #22,Retail,-241346.5,0.0,18302.3,3951.3,-219092.9,10.8,-27.9,Consider closing or relocating
+12,Sacramento Shop #12,Retail,-227200.8,0.0,515542.3,0.0,288341.5,0.0,2.7,Fix: turnaround plan restores profit
+26,Boston Shop #26,Retail,-183659.9,224547.8,3858.7,3584.2,48330.7,0.0,-5.8,Fix: turnaround plan restores profit
+41,Columbus Kitchen #41,Restaurant,-180396.1,0.0,6084.3,200206.3,25894.5,0.0,4.1,Fix: turnaround plan restores profit
+14,Pittsburgh Shop #14,Retail,-174262.2,115185.5,6579.1,30905.1,-21592.4,1.2,-2.4,Fix + grow: also needs a sales push
+38,Portland Kitchen #38,Restaurant,-2526.5,0.0,4469.6,0.0,1943.2,0.0,2.1,Fix: turnaround plan restores profit
